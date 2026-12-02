@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-hero: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Teko", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.45;
+
+  --color-club-white: #FFFFFF;
+  --color-club-cream: #FAF6F0;
+  --color-club-cream-deep: #F3ECE1;
+  --color-club-stone: #E8DFD1;
+  --color-club-ink: #111317;
+  --color-club-muted: #555B68;
+  --color-club-red: #C81E2B;
+  --color-club-red-hover: #A81622;
+  --color-club-orange: #E85D1A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #111317;
+    scroll-behavior: smooth;
+  }
+
+  h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-hero {
+    font-family: var(--font-hero);
+  }
+}
+
+/* Smooth editorial marquee ticker */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

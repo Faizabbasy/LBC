@@ -1,0 +1,19 @@
+import type { ReactNode } from 'react';
+import { Navbar } from './Navbar';
+import { Footer } from './Footer';
+import { ScrollProgressLine } from './MotionPrimitives';
+
+interface LayoutProps {
+  children: ReactNode;
+}
+
+export function Layout({ children }: LayoutProps) {
+  return (
+    <div className="flex min-h-screen flex-col bg-white text-[#111317]">
+      <ScrollProgressLine />
+      <Navbar />
+      <main className="flex-1">{children}</main>
+      <Footer />
+    </div>
+  );
+}
