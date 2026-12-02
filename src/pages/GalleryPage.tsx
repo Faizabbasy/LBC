@@ -8,6 +8,7 @@ import {
   type GalleryItem,
 } from '../data/gallery';
 import { SectionHeader } from '../components/SectionHeader';
+import { PageSEO } from '../components/PageSEO';
 import { CourtDivider, PageTransition } from '../components/MotionPrimitives';
 
 const ASPECT_CLASS: Record<GalleryItem['aspect'], string> = {
@@ -26,11 +27,18 @@ export function GalleryPage() {
 
   return (
     <PageTransition>
+      <PageSEO
+        title="Prestasi & Galeri Latihan | Lycans Basketball Club Bogor"
+        description="Dokumentasi turnamen, sesi latihan, pencapaian KU 8–10, KU 15–16, hingga Runner Up Ramadhan Cup 2026 KU 17–18 bersama Lycans Basketball Club Bogor."
+        path="/gallery"
+        imagePath="/images/ku17-ramadhan-cup-2026.jpg"
+      />
       <div className="bg-white text-[#111317]">
         {/* Header — Warm Cream */}
         <section className="bg-[#FAF6F0]">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
             <SectionHeader
+              as="h1"
               eyebrow="Achievements & Gallery • Since 2023"
               title="Arsip Lapangan & Momen Klub"
               description="Dokumentasi sesi latihan, partisipasi turnamen, sorotan pemain, dan agenda komunitas Lycans Basketball Club di Bogor."
@@ -100,7 +108,10 @@ export function GalleryPage() {
                       {item.imageUrl ? (
                         <img
                           src={item.imageUrl}
-                          alt={item.title}
+                          alt={`${item.title} — ${item.category} Lycans Basketball Club Bogor`}
+                          onError={(e) => {
+                            e.currentTarget.style.display = 'none';
+                          }}
                           className="h-full w-full object-cover"
                         />
                       ) : (

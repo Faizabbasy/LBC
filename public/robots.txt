@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update base domain when custom domain is connected
+Sitemap: https://lycansbasketball.id/sitemap.xml

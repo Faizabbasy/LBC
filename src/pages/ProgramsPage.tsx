@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Calendar, Clock, MapPin, Check, ArrowRight, ExternalLink } from 'lucide-react';
 import { PROGRAMS, TRAINING_SCHEDULE, COURT_LOCATION } from '../data/programs';
 import { SectionHeader } from '../components/SectionHeader';
+import { PageSEO } from '../components/PageSEO';
 import {
   CourtDivider,
   EditorialReveal,
@@ -13,11 +14,18 @@ import {
 export function ProgramsPage() {
   return (
     <PageTransition>
+      <PageSEO
+        title="Program Latihan & Jadwal Basket Bogor | Lycans Basketball Club"
+        description="Lihat program latihan basket untuk Kids & Foundations (6–10 tahun), Youth KU 12–16, hingga KU 17–18 serta jadwal mingguan Lycans Basketball Club di Bogor."
+        path="/programs"
+        imagePath="/images/ku8-training.jpg"
+      />
       <div className="bg-white text-[#111317]">
         {/* Page Header — Warm Cream */}
         <section className="bg-[#FAF6F0]">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
             <SectionHeader
+              as="h1"
               eyebrow="Programs & Schedule • Since 2023"
               title="Kurikulum Terstruktur untuk Semua Usia"
               description="Dari pengenalan gerak dasar hingga persiapan kompetisi, setiap program dirancang untuk membangun fundamental, game IQ, dan kepercayaan diri dengan perhatian personal dari tim pelatih."

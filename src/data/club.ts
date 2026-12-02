@@ -5,6 +5,8 @@ export interface Supporter {
   description: string;
 }
 
+export const SITE_URL = 'https://lycansbasketball.id';
+
 export const CLUB_INFO = {
   name: 'LYCANS BASKETBALL CLUB',
   shortName: 'LYCANS BASKETBALL CLUB',

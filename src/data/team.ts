@@ -6,7 +6,7 @@ export interface TeamMember {
   quote?: string;
   bio: string;
   achievements?: string[];
-  photoUrl?: string; // Isi dengan path foto asli, misal: '/images/team/pandu.jpg'
+  photoUrl?: string; // Contoh: '/images/team-pandu.jpg'
   initials: string;
 }
 

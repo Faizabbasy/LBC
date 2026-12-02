@@ -6,6 +6,7 @@ import { CLUB_INFO, SUPPORTERS, buildWhatsAppUrl } from '../data/club';
 import { PROGRAMS } from '../data/programs';
 import { KU_SHOWCASE } from '../data/gallery';
 import { SectionHeader } from '../components/SectionHeader';
+import { PageSEO } from '../components/PageSEO';
 import {
   CourtDivider,
   EditorialReveal,
@@ -25,13 +26,19 @@ export function HomePage() {
 
   return (
     <PageTransition>
+      <PageSEO
+        title="Lycans Basketball Club Bogor | Klub & Akademi Basket All Ages"
+        description="Lycans Basketball Club (Lycans BBL Club) Bogor — Klub dan akademi basket untuk semua usia sejak 2023. Where Everyone Plays & Grows: Competitive training with personal touch. Daftar trial sekarang!"
+        path="/"
+        imagePath="/images/hero-players.jpg"
+      />
       <div className="bg-white text-[#111317]">
         {/* HERO SECTION — Full-bleed Players Collage + Centered Lycans Logo */}
         <section className="relative overflow-hidden bg-[#0D0E11]">
           {/* Background Players Collage */}
           <img
             src="/images/hero-players.jpg"
-            alt="Lycans Basketball Club Players in Action"
+            alt="Kolase aksi pemain Lycans Basketball Club Bogor di lapangan basket"
             className="absolute inset-0 h-full w-full object-cover object-top"
           />
 
@@ -62,7 +69,7 @@ export function HomePage() {
               >
                 <img
                   src={CLUB_INFO.logoUrl}
-                  alt="Lycans Basketball Club Wolf Emblem"
+                  alt="Logo resmi Lycans Basketball Club Bogor"
                   className="h-auto w-[155px] sm:w-[205px] lg:w-[230px]"
                   style={{
                     filter: 'drop-shadow(0 12px 28px rgba(0,0,0,0.85))',
@@ -246,7 +253,10 @@ export function HomePage() {
                         {photo.imageUrl ? (
                           <img
                             src={photo.imageUrl}
-                            alt={photo.title}
+                            alt={`${photo.title} — Dokumentasi ${activeKu.label} Lycans Basketball Club Bogor`}
+                            onError={(e) => {
+                              e.currentTarget.style.display = 'none';
+                            }}
                             className="h-full w-full object-cover"
                           />
                         ) : (

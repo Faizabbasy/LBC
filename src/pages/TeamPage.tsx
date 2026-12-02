@@ -1,7 +1,9 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Trophy, User, Info } from 'lucide-react';
 import { LEADERSHIP_TEAM, COACHING_STAFF, type TeamMember } from '../data/team';
 import { SectionHeader } from '../components/SectionHeader';
+import { PageSEO } from '../components/PageSEO';
 import {
   CourtDivider,
   EditorialReveal,
@@ -10,11 +12,14 @@ import {
 } from '../components/MotionPrimitives';
 
 function MemberPortrait({ member }: { member: TeamMember }) {
-  if (member.photoUrl) {
+  const [imgError, setImgError] = useState(false);
+
+  if (member.photoUrl && !imgError) {
     return (
       <img
         src={member.photoUrl}
-        alt={member.name}
+        alt={`${member.name} — ${member.role} Lycans Basketball Club Bogor`}
+        onError={() => setImgError(true)}
         className="h-full w-full object-cover object-top"
       />
     );
@@ -38,11 +43,18 @@ function MemberPortrait({ member }: { member: TeamMember }) {
 export function TeamPage() {
   return (
     <PageTransition>
+      <PageSEO
+        title="Pelatih & Manajemen Klub | Lycans Basketball Club Bogor"
+        description="Kenali jajaran kepemimpinan dan pelatih Lycans Basketball Club Bogor: Ketua Club Pandu Putra Wijaya H.S., Sabrina Rahmati, Coach Ramadani Daniel, dan Coach Alka."
+        path="/team"
+        imagePath="/images/team-pandu.jpg"
+      />
       <div className="bg-white text-[#111317]">
         {/* Header — Warm Cream */}
         <section className="bg-[#FAF6F0]">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
             <SectionHeader
+              as="h1"
               eyebrow="Coaches & Management • Since 2023"
               title="Tim Manajemen & Kepelatihan"
               description="Lycans Basketball Club digerakkan oleh manajemen yang rapi dan jajaran pelatih berpengalaman di kompetisi daerah maupun regional."

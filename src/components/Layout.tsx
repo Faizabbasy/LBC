@@ -9,7 +9,7 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   return (
-    <div className="flex min-h-screen flex-col bg-white pb-[68px] text-[#111317] lg:pb-0">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-white pb-[68px] text-[#111317] lg:pb-0">
       <ScrollProgressLine />
       <Navbar />
       <main className="flex-1">{children}</main>

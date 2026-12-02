@@ -4,6 +4,7 @@ import { MessageCircle, ChevronDown, CheckCircle2, AlertCircle } from 'lucide-re
 import { CLUB_INFO, buildWhatsAppUrl } from '../data/club';
 import { TRIAL_FAQ } from '../data/faq';
 import { SectionHeader } from '../components/SectionHeader';
+import { PageSEO } from '../components/PageSEO';
 import { InstagramIcon } from '../components/InstagramIcon';
 import {
   CourtDivider,
@@ -78,11 +79,18 @@ export function TrialPage() {
 
   return (
     <PageTransition>
+      <PageSEO
+        title="Daftar Trial Basket Bogor | Lycans Basketball Club"
+        description="Jadwalkan sesi trial basket di Lycans Basketball Club Bogor untuk semua kelompok usia. Isi formulir singkat dan terhubung langsung ke WhatsApp resmi 0822-9934-9587."
+        path="/trial"
+        imagePath="/images/hero-players.jpg"
+      />
       <div className="bg-white text-[#111317]">
         {/* Header — Warm Cream */}
         <section className="bg-[#FAF6F0]">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
             <SectionHeader
+              as="h1"
               eyebrow="Book Trial • Since 2023"
               title="Daftar Sesi Trial Lycans"
               description="Isi data singkat di bawah ini untuk memformat pesan pendaftaran otomatis ke WhatsApp resmi Lycans Basketball Club Bogor."
