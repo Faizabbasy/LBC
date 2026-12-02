@@ -12,7 +12,7 @@ export function Footer() {
   );
 
   return (
-    <footer className="border-t border-black/[0.08] bg-[#111317] text-[#F5F6F8]">
+    <footer className="border-t border-black/[0.08] bg-[#C81E2B] text-white">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">
           {/* Club Brand */}
@@ -25,12 +25,12 @@ export function Footer() {
                 <p className="font-display text-2xl font-extrabold tracking-wider text-white uppercase">
                   {CLUB_INFO.name}
                 </p>
-                <p className="text-xs font-semibold tracking-[0.16em] text-[#E85D1A] uppercase">
+                <p className="text-xs font-semibold tracking-[0.16em] text-white/90 uppercase">
                   {CLUB_INFO.tagline} • {CLUB_INFO.sinceLabel}
                 </p>
               </div>
             </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-[#A1A7B3]">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-white/85">
               {CLUB_INFO.subTagline} Klub pembinaan bola basket di Bogor sejak {CLUB_INFO.establishedYear} untuk semua usia—mengutamakan teknik dasar yang benar, kedisiplinan, dan perhatian personal di lapangan.
             </p>
           </div>
@@ -40,7 +40,7 @@ export function Footer() {
             <h3 className="font-display text-sm font-bold tracking-[0.16em] text-white uppercase">
               Navigasi
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#A1A7B3]">
+            <ul className="mt-4 space-y-2.5 text-sm text-white/85">
               <li>
                 <Link to="/" className="transition-colors hover:text-white">
                   Home
@@ -74,9 +74,9 @@ export function Footer() {
             <h3 className="font-display text-sm font-bold tracking-[0.16em] text-white uppercase">
               Kontak &amp; Lokasi
             </h3>
-            <ul className="mt-4 space-y-3 text-sm text-[#A1A7B3]">
+            <ul className="mt-4 space-y-3 text-sm text-white/85">
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#E85D1A]" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-white" />
                 <span>{CLUB_INFO.city}</span>
               </li>
               <li>
@@ -86,7 +86,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2.5 transition-colors hover:text-white"
                 >
-                  <MessageCircle className="h-4 w-4 shrink-0 text-[#E11D2E]" />
+                  <MessageCircle className="h-4 w-4 shrink-0 text-white" />
                   <span>WhatsApp: {CLUB_INFO.whatsappDisplay}</span>
                 </a>
               </li>
@@ -97,7 +97,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2.5 transition-colors hover:text-white"
                 >
-                  <InstagramIcon className="h-4 w-4 shrink-0 text-[#A1A7B3]" />
+                  <InstagramIcon className="h-4 w-4 shrink-0 text-white" />
                   <span>{CLUB_INFO.instagramHandle}</span>
                 </a>
               </li>
@@ -105,7 +105,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#A1A7B3] sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/20 pt-6 text-xs text-white/85 sm:flex-row sm:items-center">
           <p>
             &copy; {CURRENT_YEAR} {CLUB_INFO.name}. {CLUB_INFO.sinceLabel}.
           </p>

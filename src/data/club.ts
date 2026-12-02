@@ -7,7 +7,7 @@ export interface Supporter {
 
 export const CLUB_INFO = {
   name: 'LYCANS BASKETBALL CLUB',
-  shortName: 'LYCANS BBL CLUB',
+  shortName: 'LYCANS BASKETBALL CLUB',
   city: 'Bogor, Indonesia',
   establishedYear: '2023',
   sinceLabel: 'Since 2023',

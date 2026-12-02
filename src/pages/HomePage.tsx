@@ -46,14 +46,11 @@ export function HomePage() {
           />
 
           {/* Centered Focal Logo + Clean Typography */}
-          <div className="relative mx-auto flex min-h-[82vh] max-w-5xl flex-col items-center justify-center px-4 py-16 text-center sm:px-6 sm:py-24 lg:px-8">
+          <div className="relative mx-auto flex min-h-[72vh] max-w-5xl flex-col items-center justify-center px-4 py-12 text-center sm:min-h-[82vh] sm:px-6 sm:py-24 lg:px-8">
             <EditorialReveal delay={0.05}>
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-[#0D0E11]/60 px-4 py-1.5 backdrop-blur-xs">
-                <span className="h-2 w-2 rounded-full bg-[#E11D2E]" aria-hidden="true" />
-                <span className="text-xs font-bold tracking-[0.18em] text-[#F5F6F8] uppercase">
-                  {CLUB_INFO.name} • {CLUB_INFO.sinceLabel}
-                </span>
-              </div>
+              <p className="text-xs font-bold tracking-[0.22em] text-[#F5F6F8]/90 uppercase">
+                {CLUB_INFO.name} — {CLUB_INFO.sinceLabel}
+              </p>
             </EditorialReveal>
 
             {/* Centered Wolf Shield Logo */}
@@ -94,10 +91,10 @@ export function HomePage() {
 
             {/* CTAs */}
             <EditorialReveal delay={0.3}>
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+              <div className="mt-7 flex w-full max-w-sm flex-col items-stretch justify-center gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <Link
                   to="/trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#C81E2B] px-7 py-3.5 text-xs font-bold tracking-[0.14em] text-white uppercase transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#E11D2E]"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#C81E2B] px-7 py-3.5 text-xs font-bold tracking-[0.14em] text-white uppercase transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#E11D2E]"
                 >
                   Book Trial
                   <ArrowRight className="h-4 w-4" />
@@ -105,7 +102,7 @@ export function HomePage() {
 
                 <Link
                   to="/programs"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-[#0D0E11]/50 px-6 py-3.5 text-xs font-bold tracking-[0.14em] text-white uppercase transition-all duration-150 hover:-translate-y-0.5 hover:border-white hover:bg-[#0D0E11]/80"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-[#0D0E11]/50 px-6 py-3.5 text-xs font-bold tracking-[0.14em] text-white uppercase transition-all duration-150 hover:-translate-y-0.5 hover:border-white hover:bg-[#0D0E11]/80"
                 >
                   Explore Programs
                 </Link>
@@ -114,7 +111,7 @@ export function HomePage() {
                   href={quickTrialWa}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-3 py-2 text-xs font-bold tracking-[0.1em] text-[#F5F6F8]/85 uppercase transition-colors hover:text-white"
+                  className="inline-flex items-center justify-center gap-2 px-3 py-2 text-xs font-bold tracking-[0.1em] text-[#F5F6F8]/85 uppercase transition-colors hover:text-white"
                 >
                   <MessageCircle className="h-4 w-4 text-[#E85D1A]" />
                   WA {CLUB_INFO.whatsappDisplay}

@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import { Layout } from './components/Layout';
+import { ClubLoader } from './components/ClubLoader';
 import { HomePage } from './pages/HomePage';
 import { ProgramsPage } from './pages/ProgramsPage';
 import { TeamPage } from './pages/TeamPage';
@@ -35,6 +36,7 @@ function AnimatedRoutes() {
 export function App() {
   return (
     <BrowserRouter>
+      <ClubLoader />
       <ScrollToTop />
       <Layout>
         <AnimatedRoutes />
