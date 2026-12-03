@@ -5,7 +5,7 @@ export interface Supporter {
   description: string;
 }
 
-export const SITE_URL = 'https://lycansbasketball.id';
+export const SITE_URL = 'https://lbc-psi-bay.vercel.app';
 
 export const CLUB_INFO = {
   name: 'LYCANS BASKETBALL CLUB',

@@ -2,14 +2,20 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/images/lycans-logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Search & Browser Icons (Lycans Logo) -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/lycans-logo.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/lycans-logo.png" />
+    <link rel="shortcut icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/lycans-logo.png" />
+
     <title>Lycans Basketball Club Bogor | Klub &amp; Akademi Basket All Ages</title>
     <meta
       name="description"
       content="Lycans Basketball Club (Lycans BBL Club) Bogor — Klub dan akademi basket untuk semua usia sejak 2023. Where Everyone Plays &amp; Grows: Competitive training with personal touch. Daftar trial sekarang!"
     />
-    <link rel="canonical" href="https://lycansbasketball.id/" />
+    <link rel="canonical" href="https://lbc-psi-bay.vercel.app/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -20,8 +26,8 @@
       property="og:description"
       content="Where Everyone Plays &amp; Grows — Competitive training with personal touch di Bogor untuk semua kelompok usia. Daftar sesi trial via WhatsApp."
     />
-    <meta property="og:url" content="https://lycansbasketball.id/" />
-    <meta property="og:image" content="https://lycansbasketball.id/images/hero-players.jpg" />
+    <meta property="og:url" content="https://lbc-psi-bay.vercel.app/" />
+    <meta property="og:image" content="https://lbc-psi-bay.vercel.app/images/hero-players.jpg" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -30,32 +36,45 @@
       name="twitter:description"
       content="Where Everyone Plays &amp; Grows — Competitive training with personal touch di Bogor untuk semua usia."
     />
-    <meta name="twitter:image" content="https://lycansbasketball.id/images/hero-players.jpg" />
+    <meta name="twitter:image" content="https://lbc-psi-bay.vercel.app/images/hero-players.jpg" />
 
-    <!-- Structured Data (SportsClub) -->
+    <!-- Structured Data (WebSite + SportsClub for Google Search Site Name & Logo) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SportsClub",
-        "name": "Lycans Basketball Club",
-        "alternateName": "Lycans BBL Club",
-        "url": "https://lycansbasketball.id",
-        "logo": "https://lycansbasketball.id/images/lycans-logo.png",
-        "image": "https://lycansbasketball.id/images/hero-players.jpg",
-        "foundingDate": "2023",
-        "slogan": "Where Everyone Plays & Grows",
-        "description": "Klub pembinaan bola basket di Bogor, Indonesia untuk semua usia dengan pendekatan competitive training with personal touch.",
-        "sport": "Basketball",
-        "telephone": "+6282299349587",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Bogor",
-          "addressRegion": "West Java",
-          "addressCountry": "ID"
-        },
-        "areaServed": "Bogor, West Java, Indonesia",
-        "sameAs": [
-          "https://www.instagram.com/lycans.basketballbgr/"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Lycans Basketball Club",
+            "alternateName": "Lycans BBL Club",
+            "url": "https://lbc-psi-bay.vercel.app/"
+          },
+          {
+            "@type": "SportsClub",
+            "name": "Lycans Basketball Club",
+            "alternateName": "Lycans BBL Club",
+            "url": "https://lbc-psi-bay.vercel.app/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://lbc-psi-bay.vercel.app/images/lycans-logo.png"
+            },
+            "image": "https://lbc-psi-bay.vercel.app/images/hero-players.jpg",
+            "foundingDate": "2023",
+            "slogan": "Where Everyone Plays & Grows",
+            "description": "Klub pembinaan bola basket di Bogor, Indonesia untuk semua usia dengan pendekatan competitive training with personal touch.",
+            "sport": "Basketball",
+            "telephone": "+6282299349587",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bogor",
+              "addressRegion": "West Java",
+              "addressCountry": "ID"
+            },
+            "areaServed": "Bogor, West Java, Indonesia",
+            "sameAs": [
+              "https://www.instagram.com/lycans.basketballbgr/"
+            ]
+          }
         ]
       }
     </script>
